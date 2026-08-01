@@ -1,13 +1,47 @@
-# Portfólio João Santos
+# 💼 Portfólio | João Santos
 
-Site-portfólio profissional em português do Brasil, criado com Next.js, TypeScript, Tailwind CSS e Lucide React.
+Este repositório contém o código-fonte do meu portfólio profissional, desenvolvido para apresentar minha trajetória, habilidades, projetos e formas de contato de maneira moderna, responsiva e de fácil navegação.
 
-## Requisitos
+O objetivo do projeto é servir como uma vitrine do meu trabalho na área de tecnologia, reunindo projetos, experiências e conhecimentos adquiridos durante minha formação e estudos.
 
-- Node.js 20 ou superior.
-- npm como gerenciador de pacotes.
+## 🚀 Tecnologias utilizadas
 
-## Como executar localmente
+* Next.js
+* TypeScript
+* Tailwind CSS
+* Lucide React
+
+## ✨ Funcionalidades
+
+* Página inicial com apresentação profissional
+* Seção de projetos desenvolvidos
+* Tecnologias e competências
+* Links para GitHub, LinkedIn e demais contatos
+* Layout responsivo para desktop, tablet e smartphone
+* Interface moderna e otimizada para desempenho
+
+## 📁 Estrutura do projeto
+
+```text
+app/                # Páginas da aplicação
+components/         # Componentes reutilizáveis
+data/               # Informações de perfil e projetos
+public/             # Arquivos estáticos
+```
+
+## ▶️ Executando o projeto
+
+Clone o repositório:
+
+```bash
+git clone <URL_DO_REPOSITORIO>
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd nome-do-projeto
+```
 
 Instale as dependências:
 
@@ -15,46 +49,36 @@ Instale as dependências:
 npm install
 ```
 
-Execute o servidor local:
+Inicie o ambiente de desenvolvimento:
 
 ```bash
 npm run dev
 ```
 
-Abra `http://localhost:3000` no navegador.
+Depois, acesse:
 
-## Build de produção
+```
+http://localhost:3000
+```
+
+## 📦 Build para produção
 
 ```bash
 npm run build
 ```
 
-## Publicação na Vercel
+## 🌐 Deploy
 
-1. Envie o projeto para um repositório Git.
-2. Acesse a Vercel e importe o repositório.
-3. Mantenha as configurações padrão para Next.js:
-   - Install Command: `npm install`
-   - Build Command: `npm run build`
-   - Output Directory: deixe em branco
-4. Confirme o deploy somente quando quiser publicar.
+O projeto está preparado para publicação na Vercel utilizando a configuração padrão para aplicações Next.js.
 
-Este projeto não usa backend, banco de dados, login, formulário ou APIs próprias.
+## 🔒 Segurança
 
-## Segurança
+Foram adicionados headers básicos de segurança para melhorar a proteção da aplicação durante a navegação, além da utilização de boas práticas para abertura de links externos.
 
-O projeto configura headers básicos no Next.js:
+## 📌 Status
 
-- `X-Content-Type-Options: nosniff`
-- `X-Frame-Options: DENY`
-- `Referrer-Policy: strict-origin-when-cross-origin`
-- `Permissions-Policy: camera=(), microphone=(), geolocation=()`
+O projeto permanece em constante evolução. Novas funcionalidades, melhorias visuais e novos projetos serão adicionados conforme meu desenvolvimento profissional.
 
-Links externos abertos em nova aba usam `rel="noopener noreferrer"`.
+---
 
-## Estrutura
-
-- `app/`: páginas, layout e estilos globais.
-- `components/`: seções reutilizáveis do portfólio.
-- `data/projects.ts`: dados dos projetos exibidos no site.
-- `data/profile.ts`: links públicos e dados de navegação.
+Desenvolvido por **João Santos**.
